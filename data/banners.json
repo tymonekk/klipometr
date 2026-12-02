@@ -4,7 +4,7 @@
   "at": 1796164130,
   "frames": 15,
   "title": "Pies 369 zjadł kopyto jelenia w 30 minut",
-  "views": 3086,
+  "views": 3137,
   "t": 1796163014
  },
  "7714428784975367463": {
@@ -12,7 +12,7 @@
   "at": 1796155859,
   "frames": 14,
   "title": "369 wyrzuci iPhone'a przez okno. Też tak macie?",
-  "views": 2986,
+  "views": 3001,
   "t": 1796155422
  },
  "7714385113445862695": {
@@ -22,7 +22,7 @@
   "near": 0.623,
   "near_sec": 2,
   "title": "Każdy na Majorze gra na OLED-zie 720 Hz",
-  "views": 56800,
+  "views": 57500,
   "t": 1796145255
  },
  "7713687294284270887": {
@@ -30,7 +30,7 @@
   "at": 1796060458,
   "frames": 21,
   "title": "GTA 6 zniszczyło GTA 5. Zgadzacie się?",
-  "views": 30000,
+  "views": 30100,
   "t": 1796059811
  },
  "7713687233814940961": {
@@ -38,7 +38,7 @@
   "at": 1796047441,
   "frames": 24,
   "title": "369 lubi patrzeć, jak United przegrywa. Komu kibicujecie?",
-  "views": 6975,
+  "views": 6982,
   "t": 1796047255
  },
  "7713687093347749159": {
@@ -46,7 +46,7 @@
   "at": 1796036568,
   "frames": 9,
   "title": "369 pomylił kod Steam z numerem telefonu",
-  "views": 86700,
+  "views": 86900,
   "t": 1796036425
  },
  "7713686979170372897": {
@@ -59,19 +59,19 @@
  },
  "7713686863713717537": {
   "title": "Fotele gamingowe nie mają sensu. A wy na czym siedzicie?",
-  "views": 21900,
+  "views": 22000,
   "t": 1795982677,
   "error": "ERROR: [TikTok] 7713686863713717537: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 7,
-  "last_try": 1796162768
+  "tries": 8,
+  "last_try": 1796206356
  },
  "7713686780859469095": {
   "banner": false,
   "at": 1796002613,
   "frames": 44,
   "title": "Ragebaitowanie na Logitecha nie ma sensu",
-  "views": 6712,
+  "views": 6716,
   "t": 1796002209
  },
  "7713686677423934759": {
@@ -150,7 +150,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7191,
+  "views": 7193,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -176,7 +176,7 @@
   "color": "niebieski",
   "score": 0.976,
   "title": "Co drugi TikTok to shot z 369 (współpraca)",
-  "views": 17300,
+  "views": 17400,
   "t": 1795831202,
   "t_src": "page"
  },
@@ -189,7 +189,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 4948,
+  "views": 4950,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -317,7 +317,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 5712,
+  "views": 5713,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -942,7 +942,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 225800,
+  "views": 225900,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -975,7 +975,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8003,
+  "views": 8006,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -2244,7 +2244,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 292000,
+  "views": 292100,
   "t": null
  }
 }
