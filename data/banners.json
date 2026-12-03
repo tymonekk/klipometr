@@ -1,10 +1,20 @@
 {
+ "7715136795993787670": {
+  "banner": false,
+  "at": 1796329819,
+  "frames": 56,
+  "near": 0.706,
+  "near_sec": 55,
+  "title": "Ile naprawdę zarabia Simek? Wierzycie mu?",
+  "views": 0,
+  "t": 1796320266
+ },
  "7715136235408248086": {
   "banner": false,
   "at": 1796320834,
   "frames": 19,
   "title": "369 wyrzucił najlepszego OLED-a na świecie",
-  "views": 15200,
+  "views": 16300,
   "t": 1796320139
  },
  "7714729870021889319": {
@@ -20,7 +30,7 @@
   "at": 1796164130,
   "frames": 15,
   "title": "Pies 369 zjadł kopyto jelenia w 30 minut",
-  "views": 4622,
+  "views": 4633,
   "t": 1796163014
  },
  "7714428784975367463": {
@@ -28,7 +38,7 @@
   "at": 1796155859,
   "frames": 14,
   "title": "369 wyrzuci iPhone'a przez okno. Też tak macie?",
-  "views": 4083,
+  "views": 4089,
   "t": 1796155422
  },
  "7714385113445862695": {
@@ -38,7 +48,7 @@
   "near": 0.623,
   "near_sec": 2,
   "title": "Każdy na Majorze gra na OLED-zie 720 Hz",
-  "views": 87600,
+  "views": 87700,
   "t": 1796145255
  },
  "7713687294284270887": {
@@ -54,7 +64,7 @@
   "at": 1796047441,
   "frames": 24,
   "title": "369 lubi patrzeć, jak United przegrywa. Komu kibicujecie?",
-  "views": 7533,
+  "views": 7535,
   "t": 1796047255
  },
  "7713687093347749159": {
@@ -166,7 +176,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7390,
+  "views": 7391,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -205,7 +215,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 5243,
+  "views": 5244,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -255,7 +265,7 @@
   "color": "zloty",
   "score": 0.945,
   "title": "369 chce wywalić scamy z TikToka [wspolpraca]",
-  "views": 3592,
+  "views": 3593,
   "t": 1795792503,
   "t_src": "page"
  },
@@ -333,7 +343,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 5869,
+  "views": 5872,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -427,7 +437,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 7180,
+  "views": 7181,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -898,7 +908,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 przeprowadzi się dla serwera Faceita",
-  "views": 31600,
+  "views": 31700,
   "t": 1794915165,
   "t_src": "page"
  },
@@ -958,7 +968,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 233000,
+  "views": 233200,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -991,7 +1001,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8161,
+  "views": 8162,
   "t": 1794855623,
   "t_src": "page"
  },
