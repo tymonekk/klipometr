@@ -6,17 +6,17 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 1278,
+  "views": 1335,
   "t": 1796450400
  },
  "7715138819929935126": {
   "title": "Żebranie o skiny kończy się banem",
-  "views": 1724,
+  "views": 2015,
   "t": 1796320737,
   "error": "ERROR: [TikTok] 7715138819929935126: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 1,
-  "last_try": 1796435782
+  "tries": 2,
+  "last_try": 1796461523
  },
  "7715138695455673622": {
   "banner": false,
@@ -31,7 +31,7 @@
   "at": 1796413253,
   "frames": 14,
   "title": "Ile może zarobić shoter u 369?",
-  "views": 2172,
+  "views": 2180,
   "t": 1796412600
  },
  "7715138405184703766": {
@@ -39,7 +39,7 @@
   "at": 1796404936,
   "frames": 18,
   "title": "Simek pomylił FPS-y z pingiem",
-  "views": 1664,
+  "views": 1669,
   "t": 1796404500
  },
  "7715138279200394518": {
@@ -47,17 +47,17 @@
   "at": 1796397043,
   "frames": 25,
   "title": "Attack Shark jak myszka twojej mamy",
-  "views": 27800,
+  "views": 28300,
   "t": 1796396400
  },
  "7715138142810000662": {
   "title": "Najlepsza kosa w CS2 do wygrania za oglądanie",
-  "views": 1671,
+  "views": 1691,
   "t": 1796320579,
   "error": "ERROR: [TikTok] 7715138142810000662: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 6,
-  "last_try": 1796409065
+  "tries": 7,
+  "last_try": 1796461524
  },
  "7715138008726392086": {
   "banner": false,
@@ -66,7 +66,7 @@
   "near": 0.631,
   "near_sec": 7,
   "title": "369 4K z AWP na Cache",
-  "views": 1822,
+  "views": 1824,
   "t": 1796380200
  },
  "7715137852216118530": {
@@ -74,7 +74,7 @@
   "at": 1796372560,
   "frames": 15,
   "title": "Po co 369 płaci tyle kasy shoterom?",
-  "views": 52400,
+  "views": 52500,
   "t": 1796372100
  },
  "7715137722414894358": {
@@ -82,7 +82,7 @@
   "at": 1796364100,
   "frames": 34,
   "title": "Wooting 60 HE vs Apex Pro Mini. Co wybieracie?",
-  "views": 18800,
+  "views": 18900,
   "t": 1796364000
  },
  "7715137469435464982": {
@@ -90,7 +90,7 @@
   "at": 1796349724,
   "frames": 11,
   "title": "Drogie skiny sprzedać czy trzymać?",
-  "views": 2108,
+  "views": 2110,
   "t": 1796349600
  },
  "7715136977472949526": {
@@ -445,7 +445,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6006,
+  "views": 6010,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -947,7 +947,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Izak zdradził Polskę i żonę",
-  "views": 1872,
+  "views": 1873,
   "t": 1794960000,
   "t_src": "page"
  },
@@ -1058,7 +1058,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 ma ferie od Mamm0na",
-  "views": 9110,
+  "views": 9111,
   "t": 1794886106,
   "t_src": "page"
  },
@@ -1070,7 +1070,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 253100,
+  "views": 253200,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -2310,7 +2310,7 @@
   "at": 1795535745,
   "frames": 48,
   "title": "Najgorszy nawyk Mamm0na",
-  "views": 520400,
+  "views": 520500,
   "t": 1790588759
  },
  "7690350161498819872": {
