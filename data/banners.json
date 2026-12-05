@@ -4,7 +4,7 @@
   "at": 1796472458,
   "frames": 29,
   "title": "Na tych stronach nie wypłacisz wygranej",
-  "views": 5166,
+  "views": 5205,
   "t": 1796472000
  },
  "7715138951920553238": {
@@ -14,17 +14,17 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 3595,
+  "views": 3609,
   "t": 1796450400
  },
  "7715138819929935126": {
   "title": "Żebranie o skiny kończy się banem",
-  "views": 2695,
+  "views": 2714,
   "t": 1796320737,
   "error": "ERROR: [TikTok] 7715138819929935126: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 4,
-  "last_try": 1796491258
+  "tries": 5,
+  "last_try": 1796494036
  },
  "7715138695455673622": {
   "banner": false,
@@ -39,7 +39,7 @@
   "at": 1796413253,
   "frames": 14,
   "title": "Ile może zarobić shoter u 369?",
-  "views": 2397,
+  "views": 2400,
   "t": 1796412600
  },
  "7715138405184703766": {
@@ -47,7 +47,7 @@
   "at": 1796404936,
   "frames": 18,
   "title": "Simek pomylił FPS-y z pingiem",
-  "views": 1805,
+  "views": 1806,
   "t": 1796404500
  },
  "7715138279200394518": {
@@ -55,12 +55,12 @@
   "at": 1796397043,
   "frames": 25,
   "title": "Attack Shark jak myszka twojej mamy",
-  "views": 45900,
+  "views": 46000,
   "t": 1796396400
  },
  "7715138142810000662": {
   "title": "Najlepsza kosa w CS2 do wygrania za oglądanie",
-  "views": 1765,
+  "views": 1769,
   "t": 1796320579,
   "error": "ERROR: [TikTok] 7715138142810000662: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
@@ -74,7 +74,7 @@
   "near": 0.631,
   "near_sec": 7,
   "title": "369 4K z AWP na Cache",
-  "views": 1900,
+  "views": 1903,
   "t": 1796380200
  },
  "7715137852216118530": {
@@ -260,7 +260,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5001,
+  "views": 5002,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -453,7 +453,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6046,
+  "views": 6047,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -1078,7 +1078,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 262300,
+  "views": 262500,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -1111,7 +1111,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8275,
+  "views": 8276,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -1123,7 +1123,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Kosa za 300 koła to budżetówka?",
-  "views": 71300,
+  "views": 71400,
   "t": 1794846056,
   "t_src": "page"
  },
