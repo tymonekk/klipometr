@@ -1,4 +1,12 @@
 {
+ "7715571425435749654": {
+  "banner": false,
+  "at": 1796472458,
+  "frames": 29,
+  "title": "Na tych stronach nie wypłacisz wygranej",
+  "views": 426,
+  "t": 1796421461
+ },
  "7715138951920553238": {
   "banner": false,
   "at": 1796451155,
@@ -6,7 +14,7 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 2622,
+  "views": 2695,
   "t": 1796450400
  },
  "7715138819929935126": {
@@ -31,7 +39,7 @@
   "at": 1796413253,
   "frames": 14,
   "title": "Ile może zarobić shoter u 369?",
-  "views": 2293,
+  "views": 2296,
   "t": 1796412600
  },
  "7715138405184703766": {
@@ -39,7 +47,7 @@
   "at": 1796404936,
   "frames": 18,
   "title": "Simek pomylił FPS-y z pingiem",
-  "views": 1742,
+  "views": 1744,
   "t": 1796404500
  },
  "7715138279200394518": {
@@ -47,7 +55,7 @@
   "at": 1796397043,
   "frames": 25,
   "title": "Attack Shark jak myszka twojej mamy",
-  "views": 36800,
+  "views": 37200,
   "t": 1796396400
  },
  "7715138142810000662": {
@@ -74,7 +82,7 @@
   "at": 1796372560,
   "frames": 15,
   "title": "Po co 369 płaci tyle kasy shoterom?",
-  "views": 54300,
+  "views": 54400,
   "t": 1796372100
  },
  "7715137722414894358": {
@@ -252,7 +260,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 4987,
+  "views": 4988,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -317,7 +325,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 5519,
+  "views": 5520,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -526,7 +534,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6183,
+  "views": 6184,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -539,7 +547,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 7388,
+  "views": 7389,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -843,7 +851,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 nie przeleje ci na kartę graficzną",
-  "views": 1643,
+  "views": 1644,
   "t": 1795100400,
   "t_src": "page"
  },
@@ -1070,7 +1078,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 256200,
+  "views": 256400,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -1091,7 +1099,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 nie będzie grał z Mamm0nem dla liczb",
-  "views": 7689,
+  "views": 7690,
   "t": 1794869823,
   "t_src": "page"
  },
