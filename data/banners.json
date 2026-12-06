@@ -1,10 +1,18 @@
 {
+ "7715962604505550102": {
+  "banner": false,
+  "at": 1796563928,
+  "frames": 38,
+  "title": "Każdy wbije 10 level na Faceicie. Wierzycie w to?",
+  "views": 60,
+  "t": 1796512539
+ },
  "7715962466525646102": {
   "banner": false,
   "at": 1796554898,
   "frames": 21,
   "title": "Na Kicku zarabia się dużo więcej. Kick czy Twitch?",
-  "views": 2022,
+  "views": 2064,
   "t": 1796554800
  },
  "7715962357331037462": {
@@ -14,7 +22,7 @@
   "near": 0.658,
   "near_sec": 0,
   "title": "Iqunix vs SteelSeries. Co wybieracie?",
-  "views": 2610,
+  "views": 2686,
   "t": 1796545800
  },
  "7715962209288850710": {
@@ -22,7 +30,7 @@
   "at": 1796537487,
   "frames": 73,
   "title": "CS2 jest cięższy od Valoranta. Zgadzacie się?",
-  "views": 3548,
+  "views": 3643,
   "t": 1796536800
  },
  "7715962093505383703": {
@@ -30,7 +38,7 @@
   "at": 1796517617,
   "frames": 13,
   "title": "30 tysięcy na Premierze w 7 dni. Ile wy macie?",
-  "views": 2236,
+  "views": 2251,
   "t": 1796517000
  },
  "7715939325166308630": {
@@ -38,7 +46,7 @@
   "at": 1796508204,
   "frames": 29,
   "title": "Mamm0n ma ulubieńców na czacie. Też tak macie?",
-  "views": 3277,
+  "views": 3282,
   "t": 1796507126
  },
  "7715571425435749654": {
@@ -46,7 +54,7 @@
   "at": 1796472458,
   "frames": 29,
   "title": "Na tych stronach nie wypłacisz wygranej",
-  "views": 8565,
+  "views": 8595,
   "t": 1796472000
  },
  "7715138951920553238": {
@@ -56,7 +64,7 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 3967,
+  "views": 3970,
   "t": 1796450400
  },
  "7715138819929935126": {
@@ -81,7 +89,7 @@
   "at": 1796413253,
   "frames": 14,
   "title": "Ile może zarobić shoter u 369?",
-  "views": 2571,
+  "views": 2574,
   "t": 1796412600
  },
  "7715138405184703766": {
@@ -89,7 +97,7 @@
   "at": 1796404936,
   "frames": 18,
   "title": "Simek pomylił FPS-y z pingiem",
-  "views": 1950,
+  "views": 1953,
   "t": 1796404500
  },
  "7715138279200394518": {
@@ -302,7 +310,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5034,
+  "views": 5035,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -328,7 +336,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7615,
+  "views": 7616,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -367,7 +375,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 5607,
+  "views": 5608,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -976,7 +984,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9344,
+  "views": 9346,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1120,7 +1128,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 271900,
+  "views": 272200,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -1141,7 +1149,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 nie będzie grał z Mamm0nem dla liczb",
-  "views": 7696,
+  "views": 7697,
   "t": 1794869823,
   "t_src": "page"
  },
