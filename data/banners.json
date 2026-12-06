@@ -4,7 +4,7 @@
   "at": 1796508204,
   "frames": 29,
   "title": "Mamm0n ma ulubieńców na czacie. Też tak macie?",
-  "views": 2774,
+  "views": 2808,
   "t": 1796507126
  },
  "7715571425435749654": {
@@ -12,7 +12,7 @@
   "at": 1796472458,
   "frames": 29,
   "title": "Na tych stronach nie wypłacisz wygranej",
-  "views": 6640,
+  "views": 6666,
   "t": 1796472000
  },
  "7715138951920553238": {
@@ -22,17 +22,17 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 3809,
+  "views": 3811,
   "t": 1796450400
  },
  "7715138819929935126": {
   "title": "Żebranie o skiny kończy się banem",
-  "views": 2714,
+  "views": 2970,
   "t": 1796320737,
   "error": "ERROR: [TikTok] 7715138819929935126: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 5,
-  "last_try": 1796494036
+  "tries": 6,
+  "last_try": 1796516171
  },
  "7715138695455673622": {
   "banner": false,
@@ -47,7 +47,7 @@
   "at": 1796413253,
   "frames": 14,
   "title": "Ile może zarobić shoter u 369?",
-  "views": 2490,
+  "views": 2491,
   "t": 1796412600
  },
  "7715138405184703766": {
@@ -55,7 +55,7 @@
   "at": 1796404936,
   "frames": 18,
   "title": "Simek pomylił FPS-y z pingiem",
-  "views": 1884,
+  "views": 1885,
   "t": 1796404500
  },
  "7715138279200394518": {
@@ -63,17 +63,17 @@
   "at": 1796397043,
   "frames": 25,
   "title": "Attack Shark jak myszka twojej mamy",
-  "views": 55000,
+  "views": 55300,
   "t": 1796396400
  },
  "7715138142810000662": {
   "title": "Najlepsza kosa w CS2 do wygrania za oglądanie",
-  "views": 1769,
+  "views": 1824,
   "t": 1796320579,
   "error": "ERROR: [TikTok] 7715138142810000662: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 7,
-  "last_try": 1796461524
+  "tries": 8,
+  "last_try": 1796516174
  },
  "7715138008726392086": {
   "banner": false,
@@ -90,7 +90,7 @@
   "at": 1796372560,
   "frames": 15,
   "title": "Po co 369 płaci tyle kasy shoterom?",
-  "views": 57900,
+  "views": 58000,
   "t": 1796372100
  },
  "7715137722414894358": {
@@ -942,7 +942,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9323,
+  "views": 9324,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1086,7 +1086,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 265800,
+  "views": 265900,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -2326,7 +2326,7 @@
   "at": 1795535745,
   "frames": 48,
   "title": "Najgorszy nawyk Mamm0na",
-  "views": 520700,
+  "views": 520800,
   "t": 1790588759
  },
  "7690350161498819872": {
@@ -2388,7 +2388,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 294600,
+  "views": 294700,
   "t": null
  }
 }
