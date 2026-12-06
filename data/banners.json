@@ -15,12 +15,20 @@
   "views": 50,
   "t": 1796586116
  },
+ "7716277351826443542": {
+  "banner": false,
+  "at": 1796597317,
+  "frames": 22,
+  "title": "Widz chciał kupić podpis od 369 za 10 zł. Zapłacilibyście za podpis?",
+  "views": 1066,
+  "t": 1796585822
+ },
  "7715962604505550102": {
   "banner": false,
   "at": 1796563928,
   "frames": 38,
   "title": "Każdy wbije 10 level na Faceicie. Wierzycie w to?",
-  "views": 10800,
+  "views": 11000,
   "t": 1796563800
  },
  "7715962466525646102": {
@@ -28,7 +36,7 @@
   "at": 1796554898,
   "frames": 21,
   "title": "Na Kicku zarabia się dużo więcej. Kick czy Twitch?",
-  "views": 3569,
+  "views": 3588,
   "t": 1796554800
  },
  "7715962357331037462": {
@@ -38,7 +46,7 @@
   "near": 0.658,
   "near_sec": 0,
   "title": "Iqunix vs SteelSeries. Co wybieracie?",
-  "views": 3644,
+  "views": 3651,
   "t": 1796545800
  },
  "7715962209288850710": {
@@ -46,7 +54,7 @@
   "at": 1796537487,
   "frames": 73,
   "title": "CS2 jest cięższy od Valoranta. Zgadzacie się?",
-  "views": 7379,
+  "views": 7430,
   "t": 1796536800
  },
  "7715962093505383703": {
@@ -62,7 +70,7 @@
   "at": 1796508204,
   "frames": 29,
   "title": "Mamm0n ma ulubieńców na czacie. Też tak macie?",
-  "views": 3426,
+  "views": 3428,
   "t": 1796507126
  },
  "7715571425435749654": {
@@ -70,7 +78,7 @@
   "at": 1796472458,
   "frames": 29,
   "title": "Na tych stronach nie wypłacisz wygranej",
-  "views": 9125,
+  "views": 9130,
   "t": 1796472000
  },
  "7715138951920553238": {
@@ -80,7 +88,7 @@
   "near": 0.682,
   "near_sec": 8,
   "title": "Ragebaity są dla mądrzejszych widzów",
-  "views": 4106,
+  "views": 4110,
   "t": 1796450400
  },
  "7715138819929935126": {
@@ -121,7 +129,7 @@
   "at": 1796397043,
   "frames": 25,
   "title": "Attack Shark jak myszka twojej mamy",
-  "views": 96900,
+  "views": 97200,
   "t": 1796396400
  },
  "7715138142810000662": {
@@ -148,7 +156,7 @@
   "at": 1796372560,
   "frames": 15,
   "title": "Po co 369 płaci tyle kasy shoterom?",
-  "views": 62400,
+  "views": 62500,
   "t": 1796372100
  },
  "7715137722414894358": {
@@ -326,7 +334,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5067,
+  "views": 5068,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -352,7 +360,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7651,
+  "views": 7653,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -519,7 +527,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6122,
+  "views": 6125,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -613,7 +621,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 7480,
+  "views": 7481,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -648,7 +656,7 @@
   "color": "niebieski",
   "score": 0.997,
   "title": "Dlaczego Jakub wyzywa 369?",
-  "views": 5283,
+  "views": 5284,
   "t": 1795555517,
   "t_src": "page"
  },
@@ -979,7 +987,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 gra tylko na Faceicie",
-  "views": 25300,
+  "views": 25400,
   "t": 1795024800,
   "t_src": "page"
  },
@@ -1144,7 +1152,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 279700,
+  "views": 279900,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -1177,7 +1185,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8326,
+  "views": 8328,
   "t": 1794855623,
   "t_src": "page"
  },
