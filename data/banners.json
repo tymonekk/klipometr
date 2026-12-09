@@ -1,4 +1,24 @@
 {
+ "7717029773469289750": {
+  "banner": false,
+  "at": 1796796062,
+  "frames": 16,
+  "near": 0.519,
+  "near_sec": 13,
+  "title": "369 ogłuchł przez Simka. Też macie takiego kolegę?",
+  "views": 326,
+  "t": 1796761009
+ },
+ "7717029640019217686": {
+  "banner": false,
+  "at": 1796796071,
+  "frames": 32,
+  "near": 0.533,
+  "near_sec": 21,
+  "title": "369 chce od Simka 30% zarobków. Należy mu się?",
+  "views": 1565,
+  "t": 1796770800
+ },
  "7717029501917547798": {
   "title": "Simek podkrada shoterów 369. Kto ma lepszych shoterów?",
   "views": 1166,
@@ -13,7 +33,7 @@
   "at": 1796687758,
   "frames": 33,
   "title": "10 level vs 25 tysięcy na Premierze. Co trudniej wbić?",
-  "views": 3353,
+  "views": 3441,
   "t": 1796673600
  },
  "7716280598213479702": {
@@ -21,7 +41,7 @@
   "at": 1796628949,
   "frames": 36,
   "title": "Ulubione i najsłabsze mapy 369. A jaka jest wasza ulubiona?",
-  "views": 22200,
+  "views": 22500,
   "t": 1796628600
  },
  "7716279590569692455": {
@@ -53,7 +73,7 @@
   "at": 1796656098,
   "frames": 19,
   "title": "369 oddaje widzom 1/3 zarobków. Ktoś jeszcze tak robi?",
-  "views": 4307,
+  "views": 4485,
   "t": 1796655600
  },
  "7716277863611239702": {
@@ -69,7 +89,7 @@
   "at": 1796637799,
   "frames": 27,
   "title": "Największy shoter 369 zarobił ponad 10 tysięcy. Zostalibyście shoterem?",
-  "views": 22600,
+  "views": 23400,
   "t": 1796637600
  },
  "7716277487415610646": {
@@ -93,7 +113,7 @@
   "at": 1796563928,
   "frames": 38,
   "title": "Każdy wbije 10 level na Faceicie. Wierzycie w to?",
-  "views": 50800,
+  "views": 51500,
   "t": 1796563800
  },
  "7715962466525646102": {
@@ -101,7 +121,7 @@
   "at": 1796554898,
   "frames": 21,
   "title": "Na Kicku zarabia się dużo więcej. Kick czy Twitch?",
-  "views": 4328,
+  "views": 4373,
   "t": 1796554800
  },
  "7715962357331037462": {
@@ -111,7 +131,7 @@
   "near": 0.658,
   "near_sec": 0,
   "title": "Iqunix vs SteelSeries. Co wybieracie?",
-  "views": 4283,
+  "views": 4327,
   "t": 1796545800
  },
  "7715962209288850710": {
@@ -119,7 +139,7 @@
   "at": 1796537487,
   "frames": 73,
   "title": "CS2 jest cięższy od Valoranta. Zgadzacie się?",
-  "views": 20100,
+  "views": 20300,
   "t": 1796536800
  },
  "7715962093505383703": {
@@ -143,7 +163,7 @@
   "at": 1796472458,
   "frames": 29,
   "title": "Na tych stronach nie wypłacisz wygranej",
-  "views": 9994,
+  "views": 10000,
   "t": 1796472000
  },
  "7715138951920553238": {
@@ -399,7 +419,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5183,
+  "views": 5195,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -425,7 +445,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7793,
+  "views": 7808,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -464,7 +484,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 5830,
+  "views": 5849,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -592,7 +612,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6249,
+  "views": 6267,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -673,7 +693,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6344,
+  "views": 6354,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -686,7 +706,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 7630,
+  "views": 7647,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -721,7 +741,7 @@
   "color": "niebieski",
   "score": 0.997,
   "title": "Dlaczego Jakub wyzywa 369?",
-  "views": 5316,
+  "views": 5322,
   "t": 1795555517,
   "t_src": "page"
  },
@@ -978,7 +998,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 88600,
+  "views": 88700,
   "t": 1795111200,
   "t_src": "page"
  },
@@ -1002,7 +1022,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Jak przejść z Valoranta na CS-a?",
-  "views": 33700,
+  "views": 33800,
   "t": 1795089600,
   "t_src": "page"
  },
@@ -1052,7 +1072,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 gra tylko na Faceicie",
-  "views": 32000,
+  "views": 32100,
   "t": 1795024800,
   "t_src": "page"
  },
@@ -1073,7 +1093,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9509,
+  "views": 9518,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1157,7 +1177,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 przeprowadzi się dla serwera Faceita",
-  "views": 38800,
+  "views": 38900,
   "t": 1794915165,
   "t_src": "page"
  },
@@ -1205,7 +1225,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 ma ferie od Mamm0na",
-  "views": 9214,
+  "views": 9215,
   "t": 1794886106,
   "t_src": "page"
  },
@@ -1217,7 +1237,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Morawiecki dodał TikToka z Izakiem",
-  "views": 299100,
+  "views": 301200,
   "t": 1794878854,
   "t_src": "page"
  },
@@ -1238,7 +1258,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 nie będzie grał z Mamm0nem dla liczb",
-  "views": 7734,
+  "views": 7735,
   "t": 1794869823,
   "t_src": "page"
  },
@@ -1250,7 +1270,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8457,
+  "views": 8467,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -1262,7 +1282,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Kosa za 300 koła to budżetówka?",
-  "views": 72300,
+  "views": 72400,
   "t": 1794846056,
   "t_src": "page"
  },
@@ -2511,7 +2531,7 @@
   "near": 0.791,
   "near_sec": 53,
   "title": "369 o proszeniu o skiny",
-  "views": 238300,
+  "views": 238400,
   "t": 1788871448
  },
  "7671803781754965281": {
@@ -2519,7 +2539,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 296900,
+  "views": 297000,
   "t": null
  }
 }
