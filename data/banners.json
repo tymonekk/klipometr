@@ -1,12 +1,29 @@
 {
+ "7717402664912391446": {
+  "banner": false,
+  "at": 1796896464,
+  "frames": 20,
+  "title": "Mamm0n nie słucha zespołu. Kto tu zawalił?",
+  "views": 2629,
+  "t": 1796882400
+ },
+ "7717402608998026518": {
+  "title": "Mamm0n stoi w molotovie i flashuje swoich. Co on tu zrobił?",
+  "views": 8079,
+  "t": 1796853600,
+  "error": "ERROR: [TikTok] 7717402608998026518: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
+  "reason": "blad",
+  "tries": 1,
+  "last_try": 1796896465
+ },
  "7717395036740308227": {
   "title": "Najlepsza myszka do 500 zł według 369. Kupilibyście Skyroxa?",
   "views": 34,
   "t": 1796846059,
   "error": "ERROR: [TikTok] 7717395036740308227: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 1,
-  "last_try": 1796851731
+  "tries": 2,
+  "last_try": 1796896466
  },
  "7717377648107752726": {
   "banner": false,
@@ -21,7 +38,7 @@
   "at": 1796851746,
   "frames": 29,
   "title": "Pafu kłóci się z Mamm0nem o eco. Kto tu ma rację?",
-  "views": 22400,
+  "views": 52600,
   "t": 1796839524
  },
  "7717333125294034215": {
@@ -29,7 +46,7 @@
   "at": 1796851753,
   "frames": 17,
   "title": "Mamm0n nie trafia w plecy z Deagle'a. Też byście to zawalili?",
-  "views": 2553,
+  "views": 5850,
   "t": 1796831649
  },
  "7717329873194257697": {
@@ -37,7 +54,7 @@
   "at": 1796851762,
   "frames": 22,
   "title": "369 tłumaczy Mamm0nowi, skąd ma 60 shoterów. Opłaca się shotować dla streamerów?",
-  "views": 11000,
+  "views": 17500,
   "t": 1796830888
  },
  "7717029901995478294": {
@@ -47,7 +64,7 @@
   "near": 0.511,
   "near_sec": 5,
   "title": "Simek mówi, że 369 to jego kopia. Kto tu kogo kopiuje?",
-  "views": 2823,
+  "views": 2853,
   "t": 1796801400
  },
  "7717029773469289750": {
@@ -84,7 +101,7 @@
   "at": 1796687758,
   "frames": 33,
   "title": "10 level vs 25 tysięcy na Premierze. Co trudniej wbić?",
-  "views": 3656,
+  "views": 3810,
   "t": 1796673600
  },
  "7716280598213479702": {
@@ -124,7 +141,7 @@
   "at": 1796656098,
   "frames": 19,
   "title": "369 oddaje widzom 1/3 zarobków. Ktoś jeszcze tak robi?",
-  "views": 4893,
+  "views": 5119,
   "t": 1796655600
  },
  "7716277863611239702": {
@@ -140,7 +157,7 @@
   "at": 1796637799,
   "frames": 27,
   "title": "Największy shoter 369 zarobił ponad 10 tysięcy. Zostalibyście shoterem?",
-  "views": 26600,
+  "views": 28500,
   "t": 1796637600
  },
  "7716277487415610646": {
@@ -470,7 +487,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5240,
+  "views": 5264,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -496,7 +513,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 7881,
+  "views": 7903,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -522,7 +539,7 @@
   "color": "niebieski",
   "score": 0.976,
   "title": "Co drugi TikTok to shot z 369 (współpraca)",
-  "views": 21700,
+  "views": 21800,
   "t": 1795831202,
   "t_src": "page"
  },
@@ -535,7 +552,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 5895,
+  "views": 5937,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -624,7 +641,7 @@
   "color": "niebieski",
   "score": 0.926,
   "title": "Najlepszy pedicure gamingowy [wspolpraca]",
-  "views": 15900,
+  "views": 16000,
   "t": 1795770005,
   "t_src": "page"
  },
@@ -663,7 +680,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6334,
+  "views": 6377,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -744,7 +761,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6389,
+  "views": 6401,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -757,7 +774,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 7701,
+  "views": 7731,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -792,7 +809,7 @@
   "color": "niebieski",
   "score": 0.997,
   "title": "Dlaczego Jakub wyzywa 369?",
-  "views": 5342,
+  "views": 5348,
   "t": 1795555517,
   "t_src": "page"
  },
@@ -1026,8 +1043,8 @@
   "t": 1795068000,
   "error": "ERROR: [TikTok] 7709617034320989462: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851774
+  "tries": 36,
+  "last_try": 1796896466
  },
  "7709616409449352470": {
   "banner": true,
@@ -1049,7 +1066,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 88900,
+  "views": 89000,
   "t": 1795111200,
   "t_src": "page"
  },
@@ -1073,7 +1090,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Jak przejść z Valoranta na CS-a?",
-  "views": 34300,
+  "views": 34500,
   "t": 1795089600,
   "t_src": "page"
  },
@@ -1103,8 +1120,8 @@
   "t": 1795057200,
   "error": "ERROR: [TikTok] 7709525471888788758: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851777
+  "tries": 36,
+  "last_try": 1796896467
  },
  "7709251470444514582": {
   "title": "369 ma 2000 osób w kolejce po podpis",
@@ -1112,8 +1129,8 @@
   "t": 1795046400,
   "error": "ERROR: [TikTok] 7709251470444514582: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851781
+  "tries": 36,
+  "last_try": 1796896468
  },
  "7709251265095634198": {
   "banner": true,
@@ -1123,7 +1140,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 gra tylko na Faceicie",
-  "views": 32300,
+  "views": 32400,
   "t": 1795024800,
   "t_src": "page"
  },
@@ -1144,7 +1161,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9546,
+  "views": 9552,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1154,8 +1171,8 @@
   "t": 1794970800,
   "error": "ERROR: [TikTok] 7709249985069485334: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851786
+  "tries": 36,
+  "last_try": 1796896469
  },
  "7709249399783804182": {
   "banner": true,
@@ -1199,8 +1216,8 @@
   "t": 1794936920,
   "error": "ERROR: [TikTok] 7708909380950936864: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851790
+  "tries": 36,
+  "last_try": 1796896469
  },
  "7708909115107462432": {
   "title": "369 o ocenach w szkole",
@@ -1208,8 +1225,8 @@
   "t": 1794929649,
   "error": "ERROR: [TikTok] 7708909115107462432: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851794
+  "tries": 36,
+  "last_try": 1796896470
  },
  "7708908878448069921": {
   "title": "369 o zdradzie Izaka",
@@ -1217,8 +1234,8 @@
   "t": 1794921022,
   "error": "ERROR: [TikTok] 7708908878448069921: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851798
+  "tries": 36,
+  "last_try": 1796896471
  },
  "7708908718565510433": {
   "banner": true,
@@ -1228,7 +1245,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 przeprowadzi się dla serwera Faceita",
-  "views": 39000,
+  "views": 39100,
   "t": 1794915165,
   "t_src": "page"
  },
@@ -1238,8 +1255,8 @@
   "t": 1794909013,
   "error": "ERROR: [TikTok] 7708908615800900896: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851803
+  "tries": 36,
+  "last_try": 1796896472
  },
  "7708908418764950817": {
   "title": "Tusk z Izakiem manipulują Faceitem",
@@ -1247,8 +1264,8 @@
   "t": 1794903624,
   "error": "ERROR: [TikTok] 7708908418764950817: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851807
+  "tries": 36,
+  "last_try": 1796896472
  },
  "7708908177651289377": {
   "title": "369 dostał granatem od swojego",
@@ -1256,8 +1273,8 @@
   "t": 1794896791,
   "error": "ERROR: [TikTok] 7708908177651289377: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851811
+  "tries": 36,
+  "last_try": 1796896473
  },
  "7708907735177350433": {
   "title": "S1mek sprzedał rundę za 5 zł",
@@ -1265,8 +1282,8 @@
   "t": 1794891600,
   "error": "ERROR: [TikTok] 7708907735177350433: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851815
+  "tries": 36,
+  "last_try": 1796896474
  },
  "7708907632777514272": {
   "banner": true,
@@ -1276,7 +1293,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 ma ferie od Mamm0na",
-  "views": 9229,
+  "views": 9242,
   "t": 1794886106,
   "t_src": "page"
  },
@@ -1298,8 +1315,8 @@
   "t": 1794875234,
   "error": "ERROR: [TikTok] 7708907304845937952: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851819
+  "tries": 36,
+  "last_try": 1796896474
  },
  "7708907160800972064": {
   "banner": true,
@@ -1309,7 +1326,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 nie będzie grał z Mamm0nem dla liczb",
-  "views": 7740,
+  "views": 7748,
   "t": 1794869823,
   "t_src": "page"
  },
@@ -1321,7 +1338,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8504,
+  "views": 8514,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -1469,8 +1486,8 @@
   "t": 1794403437,
   "error": "ERROR: [TikTok] 7706904057855626518: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 35,
-  "last_try": 1796851824
+  "tries": 36,
+  "last_try": 1796896475
  },
  "7706704882543168800": {
   "banner": false,
@@ -2582,7 +2599,7 @@
   "near": 0.791,
   "near_sec": 53,
   "title": "369 o proszeniu o skiny",
-  "views": 238600,
+  "views": 238800,
   "t": 1788871448
  },
  "7671803781754965281": {
@@ -2590,7 +2607,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 297500,
+  "views": 297800,
   "t": null
  }
 }
