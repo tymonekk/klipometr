@@ -1,4 +1,14 @@
 {
+ "7720007856270986518": {
+  "banner": false,
+  "at": 1797471008,
+  "frames": 27,
+  "near": 0.603,
+  "near_sec": 23,
+  "title": "369 woli Mad Doga niż Attack Sharka. A ty co wybierasz?",
+  "views": 13300,
+  "t": 1797456300
+ },
  "7719242020115565857": {
   "banner": false,
   "at": 1797303771,
@@ -36,7 +46,7 @@
   "at": 1797303795,
   "frames": 15,
   "title": "Czemu 369 nie pokazuje twarzy? Chcielibyście ją zobaczyć?",
-  "views": 29400,
+  "views": 29800,
   "t": 1797247800
  },
  "7719040788876758294": {
@@ -62,7 +72,7 @@
   "at": 1797230229,
   "frames": 33,
   "title": "369 odradza Kovak'a do CS-a. Gdzie ćwiczysz aima?",
-  "views": 8205,
+  "views": 8438,
   "t": 1797199200
  },
  "7718771604804685078": {
@@ -70,7 +80,7 @@
   "at": 1797230236,
   "frames": 21,
   "title": "369 nie lubi nowego Faceita. Stary był lepszy?",
-  "views": 12100,
+  "views": 15300,
   "t": 1797182700
  },
  "7718771514400623894": {
@@ -111,7 +121,7 @@
   "at": 1797178916,
   "frames": 14,
   "title": "369 o cheaterach na premierze. Trafiasz na nich tak często?",
-  "views": 4190,
+  "views": 4257,
   "t": 1797147000
  },
  "7718400150304984342": {
@@ -658,7 +668,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5455,
+  "views": 5468,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -684,7 +694,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 8114,
+  "views": 8122,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -723,7 +733,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 6472,
+  "views": 6483,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -851,7 +861,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6929,
+  "views": 6958,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -932,7 +942,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6591,
+  "views": 6596,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -945,7 +955,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 8048,
+  "views": 8059,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -980,7 +990,7 @@
   "color": "niebieski",
   "score": 0.997,
   "title": "Dlaczego Jakub wyzywa 369?",
-  "views": 5471,
+  "views": 5477,
   "t": 1795555517,
   "t_src": "page"
  },
@@ -1311,7 +1321,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 gra tylko na Faceicie",
-  "views": 33100,
+  "views": 33200,
   "t": 1795024800,
   "t_src": "page"
  },
@@ -1332,7 +1342,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9781,
+  "views": 9786,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1365,7 +1375,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Cobblestone wraca do CS2?",
-  "views": 21300,
+  "views": 21400,
   "t": 1794949111,
   "t_src": "page"
  },
@@ -1416,7 +1426,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 przeprowadzi się dla serwera Faceita",
-  "views": 41800,
+  "views": 41900,
   "t": 1794915165,
   "t_src": "page"
  },
@@ -1464,7 +1474,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 ma ferie od Mamm0na",
-  "views": 9373,
+  "views": 9376,
   "t": 1794886106,
   "t_src": "page"
  },
@@ -1509,7 +1519,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8724,
+  "views": 8730,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -1521,7 +1531,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Kosa za 300 koła to budżetówka?",
-  "views": 84600,
+  "views": 84800,
   "t": 1794846056,
   "t_src": "page"
  },
@@ -2778,7 +2788,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 301400,
+  "views": 301600,
   "t": null
  }
 }
