@@ -1,4 +1,12 @@
 {
+ "7720008002224393494": {
+  "banner": false,
+  "at": 1797518813,
+  "frames": 38,
+  "title": "369 woli to niż donate za 100 zł. Zrobiłbyś to dla streamera?",
+  "views": 1850,
+  "t": 1797498000
+ },
  "7720007856270986518": {
   "banner": false,
   "at": 1797471008,
@@ -6,7 +14,7 @@
   "near": 0.603,
   "near_sec": 23,
   "title": "369 woli Mad Doga niż Attack Sharka. A ty co wybierasz?",
-  "views": 21300,
+  "views": 37000,
   "t": 1797456300
  },
  "7719242020115565857": {
@@ -46,7 +54,7 @@
   "at": 1797303795,
   "frames": 15,
   "title": "Czemu 369 nie pokazuje twarzy? Chcielibyście ją zobaczyć?",
-  "views": 29900,
+  "views": 30100,
   "t": 1797247800
  },
  "7719040788876758294": {
@@ -72,7 +80,7 @@
   "at": 1797230229,
   "frames": 33,
   "title": "369 odradza Kovak'a do CS-a. Gdzie ćwiczysz aima?",
-  "views": 8475,
+  "views": 8566,
   "t": 1797199200
  },
  "7718771604804685078": {
@@ -80,7 +88,7 @@
   "at": 1797230236,
   "frames": 21,
   "title": "369 nie lubi nowego Faceita. Stary był lepszy?",
-  "views": 16400,
+  "views": 17700,
   "t": 1797182700
  },
  "7718771514400623894": {
@@ -194,8 +202,8 @@
   "t": 1796853600,
   "error": "ERROR: [TikTok] 7717402608998026518: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 10,
-  "last_try": 1797451661
+  "tries": 11,
+  "last_try": 1797518815
  },
  "7717395036740308227": {
   "title": "Najlepsza myszka do 500 zł według 369. Kupilibyście Skyroxa?",
@@ -203,8 +211,8 @@
   "t": 1796846059,
   "error": "ERROR: [TikTok] 7717395036740308227: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 11,
-  "last_try": 1797451662
+  "tries": 12,
+  "last_try": 1797518816
  },
  "7717377648107752726": {
   "banner": false,
@@ -668,7 +676,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5473,
+  "views": 5478,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -694,7 +702,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 8126,
+  "views": 8133,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -733,7 +741,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 6490,
+  "views": 6503,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -822,7 +830,7 @@
   "color": "niebieski",
   "score": 0.926,
   "title": "Najlepszy pedicure gamingowy [wspolpraca]",
-  "views": 24400,
+  "views": 24500,
   "t": 1795770005,
   "t_src": "page"
  },
@@ -861,7 +869,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 6963,
+  "views": 6980,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -942,7 +950,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6596,
+  "views": 6597,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -955,7 +963,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 8061,
+  "views": 8066,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -1224,8 +1232,8 @@
   "t": 1795068000,
   "error": "ERROR: [TikTok] 7709617034320989462: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451663
+  "tries": 46,
+  "last_try": 1797518818
  },
  "7709616409449352470": {
   "banner": true,
@@ -1235,7 +1243,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "369 porównał CS2 do GTA 6",
-  "views": 25500,
+  "views": 25600,
   "t": 1795034957,
   "t_src": "page"
  },
@@ -1247,7 +1255,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 90400,
+  "views": 90500,
   "t": 1795111200,
   "t_src": "page"
  },
@@ -1301,8 +1309,8 @@
   "t": 1795057200,
   "error": "ERROR: [TikTok] 7709525471888788758: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451664
+  "tries": 46,
+  "last_try": 1797518819
  },
  "7709251470444514582": {
   "title": "369 ma 2000 osób w kolejce po podpis",
@@ -1310,8 +1318,8 @@
   "t": 1795046400,
   "error": "ERROR: [TikTok] 7709251470444514582: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451665
+  "tries": 46,
+  "last_try": 1797518821
  },
  "7709251265095634198": {
   "banner": true,
@@ -1342,7 +1350,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9788,
+  "views": 9789,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1352,8 +1360,8 @@
   "t": 1794970800,
   "error": "ERROR: [TikTok] 7709249985069485334: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451666
+  "tries": 46,
+  "last_try": 1797518822
  },
  "7709249399783804182": {
   "banner": true,
@@ -1397,8 +1405,8 @@
   "t": 1794936920,
   "error": "ERROR: [TikTok] 7708909380950936864: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451667
+  "tries": 46,
+  "last_try": 1797518823
  },
  "7708909115107462432": {
   "title": "369 o ocenach w szkole",
@@ -1406,8 +1414,8 @@
   "t": 1794929649,
   "error": "ERROR: [TikTok] 7708909115107462432: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 45,
-  "last_try": 1797451668
+  "tries": 46,
+  "last_try": 1797518824
  },
  "7708908878448069921": {
   "title": "369 o zdradzie Izaka",
@@ -2788,7 +2796,7 @@
   "at": 1795538916,
   "frames": 36,
   "title": "Najgorsza firma myszek!!!",
-  "views": 301600,
+  "views": 301700,
   "t": null
  }
 }
