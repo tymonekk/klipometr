@@ -1,10 +1,18 @@
 {
+ "7720744089351867651": {
+  "banner": false,
+  "at": 1797645266,
+  "frames": 26,
+  "title": "369 poleca myszkę za 350 i za 900 zł. Którą byś wybrał?",
+  "views": 49500,
+  "t": 1797635400
+ },
  "7720739723249077526": {
   "banner": false,
   "at": 1797634674,
   "frames": 29,
   "title": "369 wybiera najlepszego snajpera w historii CS. Zgadzasz się?",
-  "views": 3402,
+  "views": 3670,
   "t": 1797624807
  },
  "7720008002224393494": {
@@ -12,7 +20,7 @@
   "at": 1797518813,
   "frames": 38,
   "title": "369 woli to niż donate za 100 zł. Zrobiłbyś to dla streamera?",
-  "views": 26100,
+  "views": 26200,
   "t": 1797498000
  },
  "7720007856270986518": {
@@ -22,7 +30,7 @@
   "near": 0.603,
   "near_sec": 23,
   "title": "369 woli Mad Doga niż Attack Sharka. A ty co wybierasz?",
-  "views": 73600,
+  "views": 74500,
   "t": 1797456300
  },
  "7719242020115565857": {
@@ -62,7 +70,7 @@
   "at": 1797303795,
   "frames": 15,
   "title": "Czemu 369 nie pokazuje twarzy? Chcielibyście ją zobaczyć?",
-  "views": 30700,
+  "views": 30800,
   "t": 1797247800
  },
  "7719040788876758294": {
@@ -88,7 +96,7 @@
   "at": 1797230229,
   "frames": 33,
   "title": "369 odradza Kovak'a do CS-a. Gdzie ćwiczysz aima?",
-  "views": 9325,
+  "views": 9394,
   "t": 1797199200
  },
  "7718771604804685078": {
@@ -96,7 +104,7 @@
   "at": 1797230236,
   "frames": 21,
   "title": "369 nie lubi nowego Faceita. Stary był lepszy?",
-  "views": 18600,
+  "views": 18700,
   "t": 1797182700
  },
  "7718771514400623894": {
@@ -684,7 +692,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5505,
+  "views": 5508,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -710,7 +718,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 8200,
+  "views": 8206,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -749,7 +757,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 6561,
+  "views": 6568,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -877,7 +885,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 7079,
+  "views": 7087,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -958,7 +966,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6626,
+  "views": 6628,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -971,7 +979,7 @@
   "color": "niebieski",
   "score": 1.0,
   "title": "Największy błąd młodości 369. A wy kiedy się wyprowadziliście?",
-  "views": 8094,
+  "views": 8096,
   "t": 1795582809,
   "t_src": "page"
  },
@@ -1006,7 +1014,7 @@
   "color": "niebieski",
   "score": 0.997,
   "title": "Dlaczego Jakub wyzywa 369?",
-  "views": 5500,
+  "views": 5504,
   "t": 1795555517,
   "t_src": "page"
  },
@@ -1263,7 +1271,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 90800,
+  "views": 90900,
   "t": 1795111200,
   "t_src": "page"
  },
@@ -1287,7 +1295,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Jak przejść z Valoranta na CS-a?",
-  "views": 53300,
+  "views": 53400,
   "t": 1795089600,
   "t_src": "page"
  },
@@ -1358,7 +1366,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9834,
+  "views": 9842,
   "t": 1794981600,
   "t_src": "page"
  },
@@ -1535,7 +1543,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 o młodych streamerach",
-  "views": 8748,
+  "views": 8749,
   "t": 1794855623,
   "t_src": "page"
  },
@@ -1547,7 +1555,7 @@
   "hits": 4,
   "color": "niebieski",
   "title": "Kosa za 300 koła to budżetówka?",
-  "views": 85200,
+  "views": 85300,
   "t": 1794846056,
   "t_src": "page"
  },
