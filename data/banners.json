@@ -1,4 +1,12 @@
 {
+ "7721353561199611158": {
+  "banner": false,
+  "at": 1797768082,
+  "frames": 52,
+  "title": "369 kończy z ragebaitami. Będzie wam ich brakować?",
+  "views": 520,
+  "t": 1797767719
+ },
  "7720745043195186454": {
   "banner": false,
   "at": 1797702415,
@@ -12,7 +20,7 @@
   "at": 1797702419,
   "frames": 17,
   "title": "369 nie wydał złotówki na kosę za 25 tysięcy. Wydałbyś tyle na skina?",
-  "views": 98300,
+  "views": 98900,
   "t": 1797688800
  },
  "7720744653795904790": {
@@ -22,7 +30,7 @@
   "near": 0.567,
   "near_sec": 23,
   "title": "90% shotów 369 to ragebait. Dajesz się złapać?",
-  "views": 23100,
+  "views": 23400,
   "t": 1797679800
  },
  "7720744563433917718": {
@@ -32,7 +40,7 @@
   "near": 0.563,
   "near_sec": 65,
   "title": "369 wybiera najlepszego gracza w historii CS. A kto jest twoim typem?",
-  "views": 40200,
+  "views": 40300,
   "t": 1797670800
  },
  "7720744089351867651": {
@@ -48,7 +56,7 @@
   "at": 1797634674,
   "frames": 29,
   "title": "369 wybiera najlepszego snajpera w historii CS. Zgadzasz się?",
-  "views": 4510,
+  "views": 4512,
   "t": 1797624807
  },
  "7720008002224393494": {
@@ -66,7 +74,7 @@
   "near": 0.603,
   "near_sec": 23,
   "title": "369 woli Mad Doga niż Attack Sharka. A ty co wybierasz?",
-  "views": 77700,
+  "views": 77800,
   "t": 1797456300
  },
  "7719290540826578198": {
@@ -737,7 +745,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5546,
+  "views": 5547,
   "t": 1795870834,
   "t_src": "page"
  },
@@ -763,7 +771,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Kosa 369 to Płocka Maczeta (współpraca)",
-  "views": 8278,
+  "views": 8279,
   "t": 1795851017,
   "t_src": "page"
  },
@@ -802,7 +810,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Czas po 18-stce leci 3 razy szybciej. Też tak macie? (współpraca)",
-  "views": 6676,
+  "views": 6678,
   "t": 1795817730,
   "t_src": "page"
  },
@@ -930,7 +938,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 7171,
+  "views": 7173,
   "t": 1795744843,
   "t_src": "page"
  },
