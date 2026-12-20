@@ -12,7 +12,7 @@
   "at": 1797702419,
   "frames": 17,
   "title": "369 nie wydał złotówki na kosę za 25 tysięcy. Wydałbyś tyle na skina?",
-  "views": 78700,
+  "views": 79400,
   "t": 1797688800
  },
  "7720744653795904790": {
@@ -22,7 +22,7 @@
   "near": 0.567,
   "near_sec": 23,
   "title": "90% shotów 369 to ragebait. Dajesz się złapać?",
-  "views": 17700,
+  "views": 17800,
   "t": 1797679800
  },
  "7720744563433917718": {
@@ -32,7 +32,7 @@
   "near": 0.563,
   "near_sec": 65,
   "title": "369 wybiera najlepszego gracza w historii CS. A kto jest twoim typem?",
-  "views": 33600,
+  "views": 33800,
   "t": 1797670800
  },
  "7720744089351867651": {
@@ -40,7 +40,7 @@
   "at": 1797645266,
   "frames": 26,
   "title": "369 poleca myszkę za 350 i za 900 zł. Którą byś wybrał?",
-  "views": 322600,
+  "views": 323700,
   "t": 1797635400
  },
  "7720739723249077526": {
@@ -75,8 +75,8 @@
   "t": 1797287385,
   "error": "ERROR: [TikTok] 7719290540826578198: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 5,
-  "last_try": 1797724492
+  "tries": 6,
+  "last_try": 1797727975
  },
  "7719242020115565857": {
   "banner": false,
@@ -737,7 +737,7 @@
   "color": "niebieski",
   "score": 0.975,
   "title": "Tylko boomerzy polecają Attack Sharka (współpraca)",
-  "views": 5539,
+  "views": 5541,
   "t": 1795870834,
   "t_src": "page"
  },
