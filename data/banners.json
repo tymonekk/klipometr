@@ -6,7 +6,7 @@
   "near": 0.554,
   "near_sec": 14,
   "title": "369 zdradza, jak wbić więcej elo. Działa?",
-  "views": 116,
+  "views": 136,
   "t": 1797812483
  },
  "7721545712533507350": {
@@ -14,7 +14,7 @@
   "at": 1797844298,
   "frames": 58,
   "title": "369 jedzie po Mamm0nie za brak prezentu. Słusznie?",
-  "views": 260,
+  "views": 264,
   "t": 1797843600
  },
  "7721354245437492502": {
@@ -22,7 +22,7 @@
   "at": 1797790343,
   "frames": 26,
   "title": "369 nawrócił swoich hejterów. Szacunek dla nich?",
-  "views": 2650,
+  "views": 2653,
   "t": 1797789600
  },
  "7721354021050518806": {
@@ -40,7 +40,7 @@
   "at": 1797768082,
   "frames": 52,
   "title": "369 kończy z ragebaitami. Będzie wam ich brakować?",
-  "views": 4690,
+  "views": 4694,
   "t": 1797767727
  },
  "7720745043195186454": {
@@ -56,7 +56,7 @@
   "at": 1797702419,
   "frames": 17,
   "title": "369 nie wydał złotówki na kosę za 25 tysięcy. Wydałbyś tyle na skina?",
-  "views": 140800,
+  "views": 141400,
   "t": 1797688800
  },
  "7720744653795904790": {
@@ -66,7 +66,7 @@
   "near": 0.567,
   "near_sec": 23,
   "title": "90% shotów 369 to ragebait. Dajesz się złapać?",
-  "views": 31800,
+  "views": 31900,
   "t": 1797679800
  },
  "7720744563433917718": {
@@ -76,7 +76,7 @@
   "near": 0.563,
   "near_sec": 65,
   "title": "369 wybiera najlepszego gracza w historii CS. A kto jest twoim typem?",
-  "views": 50900,
+  "views": 51000,
   "t": 1797670800
  },
  "7720744089351867651": {
@@ -307,8 +307,8 @@
   "t": 1796853600,
   "error": "ERROR: [TikTok] 7717402608998026518: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 17,
-  "last_try": 1797817500
+  "tries": 18,
+  "last_try": 1797860836
  },
  "7717395036740308227": {
   "title": "Najlepsza myszka do 500 zł według 369. Kupilibyście Skyroxa?",
@@ -316,8 +316,8 @@
   "t": 1796846059,
   "error": "ERROR: [TikTok] 7717395036740308227: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 18,
-  "last_try": 1797817501
+  "tries": 19,
+  "last_try": 1797860838
  },
  "7717377648107752726": {
   "banner": false,
@@ -974,7 +974,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 7267,
+  "views": 7269,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -1360,7 +1360,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 94400,
+  "views": 94600,
   "t": 1795111200,
   "t_src": "page"
  },
