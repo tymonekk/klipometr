@@ -1,10 +1,20 @@
 {
+ "7721545822529129730": {
+  "banner": false,
+  "at": 1797858112,
+  "frames": 58,
+  "near": 0.554,
+  "near_sec": 14,
+  "title": "369 zdradza, jak wbić więcej elo. Działa?",
+  "views": 0,
+  "t": 1797812483
+ },
  "7721545712533507350": {
   "banner": false,
   "at": 1797844298,
   "frames": 58,
   "title": "369 jedzie po Mamm0nie za brak prezentu. Słusznie?",
-  "views": 237,
+  "views": 241,
   "t": 1797843600
  },
  "7721354245437492502": {
@@ -12,7 +22,7 @@
   "at": 1797790343,
   "frames": 26,
   "title": "369 nawrócił swoich hejterów. Szacunek dla nich?",
-  "views": 2638,
+  "views": 2641,
   "t": 1797789600
  },
  "7721354021050518806": {
@@ -30,7 +40,7 @@
   "at": 1797768082,
   "frames": 52,
   "title": "369 kończy z ragebaitami. Będzie wam ich brakować?",
-  "views": 4660,
+  "views": 4667,
   "t": 1797767727
  },
  "7720745043195186454": {
@@ -66,7 +76,7 @@
   "near": 0.563,
   "near_sec": 65,
   "title": "369 wybiera najlepszego gracza w historii CS. A kto jest twoim typem?",
-  "views": 50200,
+  "views": 50400,
   "t": 1797670800
  },
  "7720744089351867651": {
@@ -964,7 +974,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 7260,
+  "views": 7261,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -1045,7 +1055,7 @@
   "color": "niebieski",
   "score": 0.999,
   "title": "Jak zostać shoterem 369",
-  "views": 6681,
+  "views": 6682,
   "t": 1795591849,
   "t_src": "page"
  },
@@ -1350,7 +1360,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 93500,
+  "views": 93700,
   "t": 1795111200,
   "t_src": "page"
  },
