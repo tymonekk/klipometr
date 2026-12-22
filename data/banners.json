@@ -1,11 +1,19 @@
 {
+ "7721877213120843030": {
+  "banner": false,
+  "at": 1797944629,
+  "frames": 30,
+  "title": "369 ocenia firmę ATK. Masz coś od nich?",
+  "views": 197,
+  "t": 1797889641
+ },
  "7721877116932984086": {
   "banner": false,
   "at": 1797930102,
   "frames": 20,
   "title": "369 robi 4K autoszmatą. Też grasz z auta?",
-  "views": 6866,
-  "t": 1797889619
+  "views": 7162,
+  "t": 1797930000
  },
  "7721876974901202198": {
   "banner": false,
@@ -66,7 +74,7 @@
   "at": 1797768082,
   "frames": 52,
   "title": "369 kończy z ragebaitami. Będzie wam ich brakować?",
-  "views": 5073,
+  "views": 5076,
   "t": 1797767727
  },
  "7720745043195186454": {
@@ -102,7 +110,7 @@
   "near": 0.563,
   "near_sec": 65,
   "title": "369 wybiera najlepszego gracza w historii CS. A kto jest twoim typem?",
-  "views": 57400,
+  "views": 57500,
   "t": 1797670800
  },
  "7720744089351867651": {
@@ -1000,7 +1008,7 @@
   "color": "zloty",
   "score": 0.865,
   "title": "CS cały weekend lepszy niż klub. Zgadzacie się? [wspolpraca]",
-  "views": 7442,
+  "views": 7443,
   "t": 1795744843,
   "t_src": "page"
  },
@@ -1386,7 +1394,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Ulubiona mapa 369",
-  "views": 103600,
+  "views": 103700,
   "t": 1795111200,
   "t_src": "page"
  },
@@ -1481,7 +1489,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Messi czy Ronaldo?",
-  "views": 9947,
+  "views": 9948,
   "t": 1794981600,
   "t_src": "page"
  },
