@@ -6,7 +6,7 @@
   "near": 0.564,
   "near_sec": 3,
   "title": "Jaka myszka za świąteczne 500zł od babuli? A Ty ile dostałeś na święta?",
-  "views": 23700,
+  "views": 24000,
   "t": 1798408800
  },
  "7724081417801469223": {
@@ -16,7 +16,7 @@
   "near": 0.648,
   "near_sec": 0,
   "title": "Opinia 369 o polskich serwerach Faceit. Lubisz grać z Polakami?",
-  "views": 16200,
+  "views": 16400,
   "t": 1798402855
  },
  "7724014036999736609": {
@@ -24,7 +24,7 @@
   "at": 1798387780,
   "frames": 35,
   "title": "Czemu 369 wyzywał sprzęt SteelSeries? Macie coś od nich?",
-  "views": 7848,
+  "views": 7862,
   "t": 1798387169
  },
  "7723358888011091233": {
@@ -58,7 +58,7 @@
   "at": 1798218309,
   "frames": 19,
   "title": "369 woli jedną drogą kosę niż cztery tańsze. A ty co byś wybrał?",
-  "views": 8345,
+  "views": 8346,
   "t": 1798218000
  },
  "7723241606677089569": {
@@ -453,8 +453,8 @@
   "t": 1796853600,
   "error": "ERROR: [TikTok] 7717402608998026518: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confi",
   "reason": "blad",
-  "tries": 30,
-  "last_try": 1798385730
+  "tries": 31,
+  "last_try": 1798429391
  },
  "7717395036740308227": {
   "title": "Najlepsza myszka do 500 zł według 369. Kupilibyście Skyroxa?",
@@ -462,8 +462,8 @@
   "t": 1796846059,
   "error": "ERROR: [TikTok] 7717395036740308227: Your IP address is blocked from accessing this post",
   "reason": "ukryty",
-  "tries": 31,
-  "last_try": 1798385731
+  "tries": 32,
+  "last_try": 1798429392
  },
  "7717377648107752726": {
   "banner": false,
@@ -1530,7 +1530,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "Jak przejść z Valoranta na CS-a?",
-  "views": 66000,
+  "views": 66100,
   "t": 1795089600,
   "t_src": "page"
  },
@@ -1580,7 +1580,7 @@
   "hits": 3,
   "color": "niebieski",
   "title": "369 gra tylko na Faceicie",
-  "views": 52800,
+  "views": 52900,
   "t": 1795024800,
   "t_src": "page"
  },
